@@ -1,0 +1,15 @@
+/* App.css - Minimal custom styles, use Tailwind for most styling */
+
+/* Optional: Logo spin animation if you use a logo image */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.logo-spin {
+  animation: logo-spin infinite 20s linear;
+}
